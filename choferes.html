@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Seleccionar Chofer</title>
+    <link rel="stylesheet" href="reservar.css">
+    <link rel="stylesheet" href="choferes.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+    <!-- Botón hamburguesa -->
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+    <nav>
+        <ul id="menu-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li id="nav-viajes"><a href="reserva.html">Solicitar Viaje</a></li>
+            <li id="nav-reserva"><a href="solicitar_reserva.html">Reservar Habitación</a></li>
+            <li><a href="nosotros.html">Sobre Nosotros</a></li>
+        
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="titulo-seccion">
+        <h2>Conductores Disponibles</h2>
+        <p>Selecciona al profesional que te acompañará en tu viaje.</p>
+    </section>
+
+    <div class="tarjetas-grid" id="contenedor-choferes">
+        </div>
+</main>
+
+<div id="modal-chofer" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="document.getElementById('modal-chofer').style.display='none'">&times;</span>
+        <div id="detalles-modal" class="detalles-chofer">
+            </div>
+    </div>
+</div>
+
+<footer>
+  <div class="footer-contenido">
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TravelGo – Agencia de Viajes Turísticos: Santa Teresa del Tuy, Estado Miranda, Venezuela.<br><br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+<script src="choferes.js"></script>
+</body>
+</html>

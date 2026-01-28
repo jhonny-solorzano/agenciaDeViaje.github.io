@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserva tu Habitación</title>
+  <link rel="stylesheet" href="solicitar_reserva.css">
+  <link rel="stylesheet" href="reservar.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="reserva.html">Solicitar Viajes</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <form id="formReserva">
+    <h2>Datos personales del huésped</h2>
+    <label>Nombre y Apellido:</label>
+    <input type="text" id="nombre" required placeholder="Ej: Juan Rodriguez">
+
+    <label>Documento de identidad o pasaporte:</label>
+    <input type="text" id="documento" required placeholder="Ej: 12345678" pattern="[0-9.]{7,15}" title="Solo números y puntos (7 a 15 caracteres)">
+
+    <label>Teléfono de contacto:</label>
+    <input type="tel" id="telefono" required placeholder="04121234567" pattern="[0-9]{10,11}" title="Ingresa 10 u 11 dígitos numéricos">
+
+    <h2>Detalles de la reserva</h2>
+    <label>Fecha de llegada:</label>
+    <input type="date" id="fechaLlegada" required>
+
+    <label>Fecha de salida:</label>
+    <input type="date" id="fechaSalida" required>
+
+    <label>Número de noches:</label>
+    <select id="noches" required>
+      <option value="" disabled selected>Selecciona cantidad de noches</option>
+    </select>
+
+    <label>Cantidad de huéspedes:</label>
+    <select id="huespedes" required>
+      <option value="" disabled selected>Selecciona cantidad de personas</option>
+    </select>
+
+    <button type="submit">Confirmar Reserva</button>
+  </form>
+</main>
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+<script src="solicitar_reserva.js"></script>
+</body>
+</html>

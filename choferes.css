@@ -1,0 +1,126 @@
+.titulo-seccion {
+    text-align: center;
+    padding: 2rem;
+    color: #023e8a;
+}
+
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card-chofer {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card-chofer:hover {
+    transform: translateY(-10px);
+}
+
+.card-chofer img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-chofer h3 {
+    margin: 10px 0 5px;
+    color: #0077b6;
+}
+
+.estrellas {
+    color: #ffb703;
+    font-size: 1.2rem;
+}
+
+
+/* ... (tus otros estilos se mantienen) */
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 2000; /* Aumentado para asegurar visibilidad */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    overflow-y: auto; /* Por si el contenido es largo en móviles */
+}
+
+.modal-contenido {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 25px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    position: relative;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.btn-confirmar {
+    background-color: #00b4d8;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.btn-confirmar:hover {
+    background-color: #023e8a;
+}
+
+/* Estilos para la X de cerrar el modal */
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    line-height: 1;
+}
+
+.cerrar:hover {
+    color: #ff4d4d; /* Cambia a rojo al pasar el mouse */
+}
+
+/* Asegurar que el modal-contenido tenga posición relativa 
+   para que la X se ubique bien respecto a él */
+.modal-contenido {
+    position: relative; /* Esto es vital */
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+    animation: slideIn 0.3s ease-out;
+}

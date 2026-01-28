@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoteles Disponibles</title>
+  <link rel="stylesheet" href="solicitar_reserva.css">
+  <link rel="stylesheet" href="reservar.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><a href="index.html">✈️ TravelGo</a></div>
+
+  <div class="menu-toggle">
+    <img src="img/menu-hamburguesa.png" alt="Menú" id="menu-btn">
+  </div>
+
+  <nav>
+    <ul id="menu-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+      <li><a href="nosotros.html">Sobre Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+    <div id="infoReserva" class="reserva-card">
+        <h3>📋 Resumen de tu reserva</h3>
+        <div class="reserva-grid">
+            <div class="reserva-detalles">
+                <p><strong>Nombre:</strong> <span id="resNombre"></span></p>
+                <p><strong>Documento:</strong> <span id="resDocumento"></span></p>
+                <p><strong>Teléfono:</strong> <span id="resTelefono"></span></p>
+                <p><strong>Fecha de llegada:</strong> <span id="resLlegada"></span></p>
+                <p><strong>Fecha de salida:</strong> <span id="resSalida"></span></p>
+                <p><strong>Noches:</strong> <span id="resNoches"></span></p>
+                <p><strong>Huéspedes:</strong> <span id="resHuespedes"></span></p>
+                <p class="total">Total estimado: $<span id="resTotal">0</span></p>
+            </div>
+            <div class="reserva-hotel">
+                <h4>🏨 Hotel seleccionado</h4>
+                <img id="resImgHotel" src="" alt="Hotel">
+                <p><strong id="resNombreHotel"></strong></p>
+                <p id="resPrecioNoche"></p>
+            </div>
+        </div>
+
+        <button id="btnPagar" class="btn-pagar-naranja">Pagar Reserva</button>
+
+        <div id="metodosPago" class="seccion-interna-pagos oculto">
+            <hr class="divisor">
+            <h3>💳 Selecciona un método de pago</h3> 
+            <div class="botones-pago-flex">
+                <button class="opcion-pago" data-metodo="tarjeta"><span>💳</span> Tarjeta</button> 
+                <button class="opcion-pago" data-metodo="pagoMovil"><span>📱</span> Pago Móvil</button> 
+                <button class="opcion-pago" data-metodo="efectivo"><span>💵</span> Efectivo</button>
+            </div>
+
+            <div id="detallePago" class="detalle-pago"></div>
+
+            <div id="subirComprobante" class="oculto">
+                <h4>📤 Subir comprobante</h4> 
+                <input type="file" id="inputComprobante" accept="image/*">
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+  <div class="footer-contenido">
+    <!-- Logo y descripción -->
+    <div class="footer-logo">
+      <h3>✈️ TravelGo</h3>
+      <p>TraveGo – Agencia de Viajes Turísticos: Nos ubicamos en la Avenida Principal de Santa Teresa del Tuy, frente a la Plaza Bolívar de Santa Teresa, Estado Miranda, Venezuela.
+        <br>
+        <br>Tu compañero ideal para descubrir destinos, hoteles y transportes únicos.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces Rápidos</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reserva.html">Solicitar Viajes</a></li>
+        <li><a href="solicitar_reserva.html">Reservar una Habitaciòn</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-social">
+      <h4>Información de la Empresa</h4>
+      <ul>
+        <li><a href="#">YouTube.com/TravelGo</a></li>
+        <li><a href="#">Instagram.com/@TravelGo</a></li>
+        <li><a href="#">Facebook.com/TravelGo</a></li>
+        <li><a href="#">TikTok.com/@TravelGo</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-copy">
+    <p>&copy; 2025 TravelGo. Todos los derechos reservados. TravelGo C.A. – RIF: J-12345678-9</p>
+  </div>
+</footer>
+
+<script src="hoteles.js"></script>
+</body>
+</html>

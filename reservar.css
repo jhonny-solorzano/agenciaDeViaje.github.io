@@ -1,0 +1,374 @@
+/* =========================================
+   ESTILOS GENERALES
+   ========================================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+/* =========================================
+   HEADER Y NAVEGACIÓN
+   ========================================= */
+header {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo a {
+  text-decoration: none;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255,255,255,0.2);
+  color: #ffdd00;
+}
+
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle img {
+  width: 35px;
+  height: 35px;
+}
+
+/* =========================================
+   SECCIÓN BUSCADOR (HERO)
+   ========================================= */
+.buscador {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('img/avion-reservas.jpg') center/cover no-repeat;
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.buscador .overlay {
+  background: rgba(255, 255, 255, 0.25); /* Opacidad baja para ver el fondo */
+  backdrop-filter: blur(10px); /* Efecto de desenfoque muy elegante */
+  -webkit-backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 20px;
+  color: #fff; /* Texto en blanco para resaltar sobre el fondo */
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.buscador h1 {
+  text-align: center;
+  color: #ffffff; /* Título en blanco */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+.campo label {
+  color: #ffffff; /* Etiquetas en blanco para que se lean bien */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.form-busqueda {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #023e8a;
+}
+
+.campo input, 
+.campo select {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.campo input:focus, 
+.campo select:focus {
+  border-color: #00b4d8;
+}
+
+#btn-ubicacion {
+  background: #00b4d8;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#btn-ubicacion:hover {
+  background: #0077b6;
+}
+
+/* =========================================
+   MÉTODO DE VIAJE
+   ========================================= */
+.metodo-viaje {
+  padding: 4rem 2rem;
+  background: #ffffff;
+  text-align: center;
+}
+
+.form-metodo {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Estilo de tarjetas para las opciones */
+.opcion {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+/* Cuando seleccionas o pasas el mouse */
+.opcion:hover {
+  border-color: #0077b6;
+  background: #eefaff;
+  transform: translateY(-10px);
+}
+
+/* Estilo para el input radio oculto pero funcional */
+.opcion input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.opcion label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #023e8a;
+  cursor: pointer;
+}
+
+/* BOTÓN SOLICITAR VIAJE - Color Azul TravelGo */
+#btnIniciar {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 3rem;
+  padding: 1.2rem;
+  background: linear-gradient(135deg, #0077b6, #023e8a); /* Degradado azul profesional */
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(2, 62, 138, 0.3);
+  transition: all 0.3s ease;
+}
+
+#btnIniciar:hover {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  box-shadow: 0 15px 25px rgba(0, 180, 216, 0.4);
+  transform: scale(1.02);
+}
+
+/* =========================================
+   SECCIÓN TIQUE (DISEÑO DE BOLETO)
+   ========================================= */
+#tique {
+  max-width: 500px;
+  margin: 3rem auto;
+  border: 2px dashed #0077b6;
+  border-left: 15px solid #0077b6;
+  padding: 2rem;
+  background: #fff;
+  position: relative;
+}
+
+#tique h2 {
+  color: #0077b6;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+#tique p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+  background: #023e8a;
+  color: #fff;
+  padding: 3rem 1.5rem 1rem;
+  margin-top: 0;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo h3 {
+  margin: 0 0 1rem;
+  font-size: 1.8rem;
+  color: #ffdd00;
+}
+
+.footer-logo p {
+  max-width: 300px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  margin-bottom: 1.2rem;
+  color: #ffdd00;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.footer-links ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-social ul li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links ul li a,
+.footer-social ul li a {
+  text-decoration: none;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-social ul li a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 1.5rem;
+  color: #aaa;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 768px) {
+  .form-busqueda {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    padding: 1rem;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: #0077b6;
+    width: 100%;
+    padding: 2rem;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .footer-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo p {
+    max-width: 100%;
+  }
+}
